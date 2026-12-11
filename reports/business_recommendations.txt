@@ -1,0 +1,76 @@
+
+BUSINESS LOSS ANALYSIS
+
+Total Loss-Making Records: 6
+Total Loss Amount: $405.00
+
+CATEGORY-WISE LOSS:
+category
+Furniture   -405
+Name: profit, dtype: int64
+
+TOP 5 LOSS-MAKING CITIES:
+city
+Mumbai   -125
+Nagpur   -120
+Delhi    -105
+Pune      -55
+Name: profit, dtype: int64
+
+DISCOUNT-WISE LOSS:
+discount
+0.60   -120
+0.45    -90
+0.50    -80
+0.35    -55
+0.40    -35
+0.30    -25
+Name: profit, dtype: int64
+
+TOP 5 LOSS-MAKING PRODUCTS:
+product_name
+Sofa           -120
+Dining Table    -90
+Desk            -80
+Cabinet         -55
+Chair           -35
+Name: profit, dtype: int64
+
+
+AI BUSINESS RECOMMENDATIONS
+**Main Business Problems**
+
+1. The company is experiencing significant losses, with a total of $405.00 in loss-making records.
+2. The majority of losses are concentrated in the "Furniture" category, with a loss amount of $405.00.
+
+**Category-wise Recommendations**
+
+1. Analyze the "Furniture" category in more detail to identify specific products or products lines that are driving losses.
+2. Consider renegotiating prices or exploring alternative suppliers for furniture items.
+3. Review inventory management processes to ensure that furniture items are being sold at optimal levels.
+
+**Discount Strategy Recommendations**
+
+1. The data suggests that discounts of 0.60, 0.45, and 0.50 are among the most common discount levels used, resulting in losses of $120, $90, and $80 respectively.
+2. Consider revising discount strategies to minimize losses, such as offering fewer discounts or adjusting the discount levels.
+3. Analyze customer behavior to determine whether discounts are being used effectively or if they are driving sales at the expense of profit margins.
+
+**City-wise Recommendations**
+
+1. The data indicates that Mumbai, Nagpur, and Delhi are among the top 5 loss-making cities, with losses of $125, $120, and $105 respectively.
+2. Review sales data to understand whether these losses are due to high costs of doing business in these cities or if there are other factors at play.
+3. Consider adjusting pricing or marketing strategies to better match the needs of customers in these cities.
+
+**Product-level Recommendations**
+
+1. The data suggests that Sofas, Dining Tables, Desks, Cabinets, and Chairs are among the top 5 loss-making products, with losses of $120, $90, $80, $55, and $35 respectively.
+2. Analyze sales data to understand the demand for these products and identify opportunities to optimize pricing or inventory levels.
+3. Review product offerings to ensure that they are aligned with customer needs and preferences.
+
+**Five Practical Actions to Reduce Losses**
+
+1. **Optimize Pricing**: Review pricing strategies for furniture items and products to ensure that prices are aligned with market conditions and customer demand.
+2. **Improve Inventory Management**: Review inventory levels and management processes to ensure that products are being sold at optimal levels and that stockouts or overstocking are minimized.
+3. **Enhance Sales and Marketing Efforts**: Review sales and marketing strategies to ensure that they are effective in driving sales and revenue growth.
+4. **Analyze Customer Behavior**: Review customer behavior and preferences to understand how to optimize pricing, inventory, and sales strategies.
+5. **Renegotiate Contracts with Suppliers**: Review contracts with suppliers to ensure that prices and terms are favorable and that there are opportunities to renegotiate or explore alternative suppliers.
