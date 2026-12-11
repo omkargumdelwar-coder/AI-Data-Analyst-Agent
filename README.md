@@ -15,6 +15,7 @@ This project helps users analyze business datasets, generate SQL queries using n
 - **Business Reports:** Generate downloadable PDF and TXT reports.
 - **Data Quality Analysis:** Check missing values, duplicates and negative values.
 - **Power BI Dashboard:** Interactive business performance dashboard.
+![AI Data Analyst Dashboard](dashboard.png)
 
 ## 🛠️ Technologies Used
 
