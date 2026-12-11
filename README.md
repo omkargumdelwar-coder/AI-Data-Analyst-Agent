@@ -1,21 +1,20 @@
 # 🤖 AI Data Analyst Agent
 
-An AI-powered Business Intelligence platform built using Python, Streamlit, Ollama, MySQL and Power BI.
+An AI-powered Business Intelligence platform built using Python, Streamlit, Ollama, MySQL, and Power BI.
 
-This project helps users analyze business datasets, generate SQL queries using natural language, identify business losses, and create AI-powered business reports.
+This project helps users analyze business datasets, generate SQL queries using natural language, identify business losses, discover insights, and create AI-powered business reports using a locally running LLM.
 
 ## 🚀 Features
 
 - **Dataset Upload:** Upload CSV and Excel datasets.
-- **Data Cleaning:** Handle missing values, duplicates and inconsistent data.
+- **Data Cleaning:** Handle missing values, duplicate records, and inconsistent data.
 - **AI SQL Agent:** Ask business questions in natural language and generate SQL queries.
-- **AI Business Insights:** Generate summaries and business insights using AI.
-- **Loss Analysis:** Identify loss-making products, categories and cities.
-- **AI Recommendations:** Generate suggestions to improve profitability.
+- **AI Business Insights:** Generate AI-powered business summaries and insights.
+- **Loss Analysis:** Identify loss-making products, categories, and cities.
+- **AI Recommendations:** Generate suggestions to improve business profitability.
 - **Business Reports:** Generate downloadable PDF and TXT reports.
-- **Data Quality Analysis:** Check missing values, duplicates and negative values.
-- **Power BI Dashboard:** Interactive business performance dashboard.
-![AI Data Analyst Dashboard](dashboard.png)
+- **Data Quality Analysis:** Analyze missing values, duplicates, and negative values.
+- **Power BI Dashboard:** Explore business performance through interactive visualizations.
 
 ## 🛠️ Technologies Used
 
@@ -29,6 +28,35 @@ This project helps users analyze business datasets, generate SQL queries using n
 | Pandas | Data processing |
 | Power BI | Business intelligence dashboard |
 | ReportLab | PDF report generation |
+
+## 📸 Project Screenshots
+
+### 1. Home Dashboard
+![Home Dashboard](screenshot/dashboard.png)
+
+### 2. Dataset Upload
+![Dataset Upload](screenshot/dataset%20upload.png)
+
+### 3. Data Cleaning Agent
+![Data Cleaning](screenshot/data%20cleaning%20agent.png)
+
+### 4. AI SQL Analyst
+![SQL Analyst](screenshot/sql%20analyst.png)
+
+### 5. AI Business Insights
+![Business Insights](screenshot/business%20insights.png)
+
+### 6. Business Loss Analysis
+![Loss Analysis](screenshot/loss%20analysis.png)
+
+### 7. AI Business Recommendations
+![Recommendations](screenshot/business%20%20recommendation.png)
+
+### 8. Business Report Generator
+![Business Report](screenshot/business%20report%20gen.png)
+
+### 9. Data Quality Analyzer
+![Data Quality](screenshot/data%20quality%20analyzer.png)
 
 ## 📂 Project Structure
 
@@ -48,10 +76,11 @@ AI-Data-Analyst-Agent/
 ├── data/
 ├── database/
 ├── reports/
+├── screenshot/
 ├── app.py
-├── test_ai.py
-├── test_fetcher.py
-└── README.md
+├── requirements.txt
+├── README.md
+└── .gitignore
 ```
 
 ## ⚙️ Installation & Setup
@@ -77,56 +106,75 @@ python -m venv venv
 
 ### 4. Install dependencies
 
-Install the required Python packages used by the project, such as:
-
 ```bash
-pip install streamlit pandas mysql-connector-python ollama reportlab openpyxl
+pip install -r requirements.txt
 ```
 
-### 5. Install and start Ollama
+### 5. Install Ollama and download the AI model
 
-Install Ollama and download the model:
+Install Ollama, then run:
 
 ```bash
 ollama pull llama3.1:8b
 ```
 
+Make sure the Ollama service is running before using the application.
+
 ### 6. Configure MySQL
 
-- Install MySQL Server.
+- Install and start MySQL Server.
 - Create a database named `ai_data_analyst`.
-- Configure your MySQL credentials using environment variables.
+- Configure your MySQL username and password.
 
-For Windows PowerShell:
+Set the password in PowerShell:
 
 ```powershell
-$
+$env:MYSQL_PASSWORD="YOUR_MYSQL_PASSWORD"
+```
 
-## 📸 Project Screenshots
+Replace the placeholder with your own MySQL password. Do not share your password publicly.
 
-### 1. Home Dashboard
-![Home Dashboard](screenshot/dashboard.png)
+### 7. Run the application
 
-### 2. Dataset Upload
-![Dataset Upload](screenshot/dataset%20upload.png)
+```bash
+streamlit run app.py
+```
 
-### 3. Data Cleaning Agent
-![Data Cleaning](screenshot/data%20cleaning%20agent.png)
+The Streamlit application will open in your browser.
 
-### 4. AI SQL Analyst
-![SQL Analyst](screenshot/sql%20analyst.png)
+## 📊 Power BI Dashboard
 
-### 5. AI Business Insights
-![Business Insights](screenshot/business%20insights.png)
+The project also includes a manually created Power BI dashboard featuring:
 
-### 6. Business Loss Analysis
-![Loss Analysis](screenshot/loss%20analysis.png)
+- Total Sales
+- Total Profit
+- Total Orders
+- Total Quantity
+- Category-wise Sales
+- Monthly Sales Trend
+- Top 10 Cities by Sales
+- Profit Analysis by Category
+- Interactive slicers
 
-### 7. AI Business Recommendations
-![Recommendations](screenshot/business%20recommendation.png)
+Power BI dashboard file: `reports/Superstore_Analytics_Dashboard.pbix`
 
-### 8. Business Report Generator
-![Business Report](screenshot/business%20report%20gen.png)
+## 🎯 Project Objective
 
-### 9. Data Quality Analyzer
-![Data Quality](screenshot/data%20quality%20analyzer.png)
+The objective of this project is to build a local AI-powered data analytics assistant that simplifies business data analysis through Python, SQL, machine learning-based language models, and business intelligence tools.
+
+## 🔮 Future Improvements
+
+- Improve support for different dataset structures.
+- Add more advanced AI-driven analytics.
+- Improve SQL query validation and security.
+- Deploy the application for online access.
+- Add more interactive visualizations.
+
+## 👨‍💻 Author
+
+**Omkar Gumdelwar**
+
+B.Tech – Robotics and Artificial Intelligence
+
+GitHub: [omkargumdelwar-coder](https://github.com/omkargumdelwar-coder)
+
