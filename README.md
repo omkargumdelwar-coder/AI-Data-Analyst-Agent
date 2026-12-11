@@ -101,3 +101,32 @@ For Windows PowerShell:
 
 ```powershell
 $
+
+## 📸 Project Screenshots
+
+### 1. Home Dashboard
+![Dashboard](dashboard.png)
+
+### 2. Dataset Upload
+![Dataset Upload](dataset%20upload.png)
+
+### 3. Data Cleaning Agent
+![Data Cleaning](data%20cleaning%20agent.png)
+
+### 4. AI SQL Analyst
+![SQL Analyst](sql%20analyst.png)
+
+### 5. AI Business Insights
+![Business Insights](business%20insights.png)
+
+### 6. Business Loss Analysis
+![Loss Analysis](loss%20analysis.png)
+
+### 7. AI Business Recommendations
+![Recommendations](business%20recommendation.png)
+
+### 8. Business Report Generator
+![Business Report](business%20report%20gen.png)
+
+### 9. Data Quality Analyzer
+![Data Quality](data%20quality%20analyzer.png)
