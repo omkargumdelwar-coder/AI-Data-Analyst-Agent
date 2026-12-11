@@ -105,28 +105,28 @@ $
 ## 📸 Project Screenshots
 
 ### 1. Home Dashboard
-![Dashboard](dashboard.png)
+![Home Dashboard](screenshot/dashboard.png)
 
 ### 2. Dataset Upload
-![Dataset Upload](dataset%20upload.png)
+![Dataset Upload](screenshot/dataset%20upload.png)
 
 ### 3. Data Cleaning Agent
-![Data Cleaning](data%20cleaning%20agent.png)
+![Data Cleaning](screenshot/data%20cleaning%20agent.png)
 
 ### 4. AI SQL Analyst
-![SQL Analyst](sql%20analyst.png)
+![SQL Analyst](screenshot/sql%20analyst.png)
 
 ### 5. AI Business Insights
-![Business Insights](business%20insights.png)
+![Business Insights](screenshot/business%20insights.png)
 
 ### 6. Business Loss Analysis
-![Loss Analysis](loss%20analysis.png)
+![Loss Analysis](screenshot/loss%20analysis.png)
 
 ### 7. AI Business Recommendations
-![Recommendations](business%20recommendation.png)
+![Recommendations](screenshot/business%20recommendation.png)
 
 ### 8. Business Report Generator
-![Business Report](business%20report%20gen.png)
+![Business Report](screenshot/business%20report%20gen.png)
 
 ### 9. Data Quality Analyzer
-![Data Quality](data%20quality%20analyzer.png)
+![Data Quality](screenshot/data%20quality%20analyzer.png)
